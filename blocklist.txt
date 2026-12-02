@@ -862,6 +862,7 @@
 45.143.234.112 # Bitget
 45.144.234.170 # rfa.org
 45.145.4.81 # slate.com
+45.148.244.166 # Northern Trust Corporation / Northern Trust Corporation
 45.150.131.146 # TikTok
 45.154.98.208 # qnb (Qatar National Bank)
 45.156.24.10 # amazon.co.jp
