@@ -739,6 +739,7 @@
 217.60.179.183 # malicious plugin makes HTTPS requests to the domain
 217.60.179.183 # suspected malware command-and-control
 217.60.195.75 # Mayor of Greater Sudbury
+217.60.71.56 # NOTION notion.com
 217.69.13.138 # download.cnet.com
 222.92.156.238 # retired HDNY test endpoint
 23.162.152.72 # fruitcraft.co
