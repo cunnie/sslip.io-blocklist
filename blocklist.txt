@@ -319,6 +319,7 @@
 158.220.127.7 # Amazon.com, Inc amazon.co
 158.247.223.122 # Some Japanese site
 158.69.116.36 # Yatırım Finansman
+159.100.13.65 # Allianz Sigorta www.allianz.com.tr
 159.195.17.180 # Orca
 159.195.69.114 # React CVE-2025-55182
 159.198.47.54 # TikTok
