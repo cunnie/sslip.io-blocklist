@@ -1180,6 +1180,7 @@
 8.222.135.173 # uzum market
 8.234.117.34 # Resident Evil (2026)
 80.225.199.157 # "Your version of Ghost is vulnerable to a critical SQL injection vulnerability"
+80.225.254.110 # JPMorgan Chase WealthOS
 80.240.21.194 # bigdev.ir
 80.242.56.112 # dailywire.com
 80.251.219.99 # kickasstorrents.to
