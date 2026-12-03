@@ -877,6 +877,7 @@
 45.148.244.166 # Northern Trust Corporation / Northern Trust Corporation
 45.150.131.146 # TikTok
 45.154.98.208 # qnb (Qatar National Bank)
+45.154.98.240 # BKV bkvcorp.com
 45.156.24.10 # amazon.co.jp
 45.156.27.4 # Fox News
 45.158.15.124 # ebaumsworld.com
