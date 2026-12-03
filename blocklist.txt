@@ -179,6 +179,7 @@
 137.184.224.51 # ford-market.com.ua
 137.184.226.70 # blogease.co
 137.220.157.25 # TikTok
+137.23.35.244 # JPMorgan Chase WealthOS
 138.124.103.200 # Apple
 138.124.54.253 # Fragment (Telegram Messenger)
 138.197.128.25 # phoenixagritech.com
