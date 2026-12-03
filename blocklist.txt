@@ -1212,6 +1212,7 @@
 82.25.34.83 # UNFPA
 82.25.39.168 # "redirects to a Russian App download site" "it does look phish-y"
 82.25.46.0/24 # United Company for Financial Services https://www.tasheelfinance.com/
+83.171.248.152 # Montepio bancomontepio.pt
 83.217.9.85 # apt.ch
 84.200.24.243 # Microsoft
 84.32.100.30 # speakeasy / fusionconnect
