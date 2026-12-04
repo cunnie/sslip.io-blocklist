@@ -47,6 +47,7 @@
 104.207.89.219 # Microsoft
 104.233.194.10 # TikTok
 104.234.11.35 # camspark.com
+104.234.174.70 # INET inet.vn
 104.234.196.206 # blizzard.com
 104.234.196.242 # unfpa.org
 104.234.46.217 # ted.com
