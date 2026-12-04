@@ -1392,3 +1392,4 @@
 98.158.28.139 # TikTok
 98.158.28.140 # TikTok
 98.83.81.123 # TradingView Inc. tradingview.com
+98.88.3.74 # Foundation Labs foundation.app
