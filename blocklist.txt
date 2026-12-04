@@ -850,6 +850,7 @@
 40.160.97.142 # Centene Corporation ilmeridian.com
 43.134.66.67 # Netflix, https://nf-43-134-66-67.sslip.io/sg
 43.134.66.67/24 # Netflix
+43.134.85.95 # Circle Internet Financial, Inc. circle.com
 43.156.4.197 # Etsy
 43.161.249.23 # Amazon.com, Inc amazon.co
 43.173.94.152 # ChatGPT
