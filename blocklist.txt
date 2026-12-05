@@ -1252,6 +1252,7 @@
 87.58.197.171 # Общество с ограниченной ответственностью "ВК"
 87.83.234.32 # Robux
 88.198.203.52 # Kaufland
+88.2.80.109 # Abantos Vertical abantosvertical.com
 88.218.17.193 # architectureau.com
 88.218.79.18 # Apple / Apple Online Store
 88.99.108.110 # download.cnet.com
