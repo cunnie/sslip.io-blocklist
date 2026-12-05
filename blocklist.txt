@@ -44,6 +44,7 @@
 104.207.66.109 # OP Financial Group
 104.207.70.204 # מנהרות הכרמל — חיפוש חשבוניות
 104.207.75.139 # TikTok / CapCut
+104.207.89.186 # bancodevenezuela.com
 104.207.89.219 # Microsoft
 104.223.20.106 # Navy Federal Credit Union navyfederal.org
 104.233.194.10 # TikTok
