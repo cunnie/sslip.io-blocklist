@@ -374,6 +374,7 @@
 167.172.212.184 # Coinbase
 167.233.126.230 # TradingView Inc. tradingview.com
 167.233.130.151 # Singularu Ideas a Medida, S.L. singularu.com
+167.233.169.103 # betist.com
 167.233.59.205 # Raiffeisen Bank
 167.234.213.68 # brew.sh
 167.235.128.251 # spotmyenergy.com
@@ -1357,6 +1358,7 @@
 93.127.160.4 # apple.com
 93.127.223.129 # reliefweb.int
 93.127.223.24 # nginx HTTP/2 (CVE-2026-123007)
+93.152.221.14 # betist.com
 93.188.161.162 # nypost.com
 93.88.74.138 # Dutch HTTP vulnerability
 94.103.92.125 # arriyadiyah.com
