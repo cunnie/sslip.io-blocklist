@@ -508,6 +508,7 @@
 185.171.26.40 # jojobet.com
 185.176.253.191 # Circle Internet Financial, Inc. usdc.com
 185.186.78.97 # slack.com
+185.19.40.164 # Phantom Technologies Inc phantom.app
 185.198.234.74 # u4.no
 185.198.57.133 # pogo.com
 185.200.177.152 # Dutch HTTP vulnerability
