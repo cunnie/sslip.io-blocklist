@@ -80,6 +80,30 @@ function extractDetailsFromXarf(messages) {
   }
 
   const xarf = JSON.parse(attachment.getDataAsString());
+
+  // X-ARF v4 (flat), e.g. {"xarf_version":"4.2.0",
+  // "source_identifier":"64.227.101.113.nip.io",
+  // "reporter":{"org":"Microsoft (Support Scams)","domain":"www.microsoft.com"}}.
+  // source_identifier may be an IP or an sslip.io/nip.io hostname.
+  if (xarf.xarf_version || xarf.source_identifier) {
+    const ips = new Set();
+    const candidates = [xarf.source_identifier, xarf.domain, xarf.url].filter(Boolean);
+    for (const c of candidates) {
+      const s = String(c).trim();
+      if (isValidIp(s)) {
+        ips.add(s);
+      } else {
+        const ip = ipFromSslipHostname(hostnameFromDefangedUrl(s));
+        if (ip) ips.add(ip);
+      }
+    }
+    const org = xarf.reporter?.org || xarf.claimed_entity;
+    const domain = xarf.reporter?.domain;
+    const target = [org, domain].filter(Boolean).join(' ');
+    return { ips: [...ips], target };
+  }
+
+  // X-ARF v3: {"Report":{"SourceIp":...},"OnBehalfOf":{"ComplainantOrg":...}}
   const ip = xarf.Report?.SourceIp;
   const org = xarf.OnBehalfOf?.ComplainantOrg;
   const domain = xarf.OnBehalfOf?.ComplainantOrgDomain;
