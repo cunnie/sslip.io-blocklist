@@ -241,6 +241,7 @@
 143.246.222.130 # JPMorgan Chase / Chase.com
 143.42.19.49 # gutschein724.de
 143.47.243.20 # Revolut revolut.com
+144.126.138.175 # WhatsApp
 144.126.145.43 # parsine.com
 144.172.101.220 # Interac
 144.172.115.128 # Interac
