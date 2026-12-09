@@ -929,6 +929,7 @@
 45.76.126.95 # HSBC Hong Kong
 45.76.95.134 # donya-e-eqtesad.com
 45.77.237.215 # foxnews.com
+45.77.68.105 # GitHub github.com
 45.79.121.173 # Venmo
 45.79.121.173 # venmo.com
 45.79.126.65 # Wells Fargo
