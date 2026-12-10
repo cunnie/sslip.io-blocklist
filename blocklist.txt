@@ -208,6 +208,7 @@
 139.59.88.201 # lbry.com
 139.84.167.74 # delta.chat
 139.84.171.117 # lgbtqnation.com
+14.225.205.16 # Yahoo!
 140.238.3.112 # usatoday.com
 140.245.214.116 # Kuwait Finance House
 140.82.39.13 # ekonomiveyatirim.com
