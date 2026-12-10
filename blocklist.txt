@@ -492,6 +492,7 @@
 178.95.176.52 # DHL
 179.43.140.198 # Allica Bank
 179.43.175.10 # Revolut
+179.43.175.22 # command and control endpoint
 179.61.249.10 # csmonitor.com
 18.130.51.16 # SQL injection vulnerability in Ghost (CVE-2026-26980)
 18.184.57.83 # shenoto.com
