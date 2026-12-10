@@ -1169,6 +1169,7 @@
 77.105.147.35 # indiatimes.com
 77.110.114.149 # Robinhood Markets, Inc.
 77.216.140.181 # Phantom Technologies Inc phantom.app
+77.216.188.82 # Universal Navigation Inc. (DBA “Uniswap Labs”) uniswap.io
 77.221.136.77 # firstpost.com
 77.221.136.78 # worldhealth.net
 77.221.137.56 # Amazon
