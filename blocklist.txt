@@ -201,6 +201,7 @@
 139.198.158.74 # @yongzhi-weee: not obtain/acquiring a ICP license
 139.28.232.233 # khabarcanada.ca
 139.59.176.152 # thestar.com
+139.59.195.30 # HSBC
 139.59.20.162 # artgram.co
 139.59.34.114 # myawady.net.mm
 139.59.58.64 # Scotiabank
