@@ -309,6 +309,7 @@
 152.53.47.35 # theintercept.com
 152.70.94.211 # muckrock.com
 153.76.167.42 # Abu Dhabi National Oil Company
+153.79.249.31 # Banco de Venezuela BDVenlínea
 154.12.61.243 # tvb.com
 154.13.7.222 # TikTok shop
 154.16.16.103 # doctorswithoutborders.org
@@ -720,6 +721,7 @@
 209.38.38.51 # cesr.org
 209.38.39.210 # Dutch HTTP vulnerability
 209.54.104.181 # Apple
+209.74.83.80 # Banco de Venezuela BDVenlínea
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
 212.108.83.24 # acquisition.com
 212.132.124.61 # key2gaming.com
