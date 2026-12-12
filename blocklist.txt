@@ -154,6 +154,7 @@
 13.63.172.241 # Costco
 13.68.154.26 # Costco
 13.80.65.209 # last.fm
+130.213.13.140 # Amazon
 132.145.49.90 # tradingview.com
 132.145.89.187 # oneworld.net
 132.243.220.6 # Dutch HTTP vulnerability
