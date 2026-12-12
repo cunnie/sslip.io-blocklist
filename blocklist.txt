@@ -937,6 +937,7 @@
 45.61.177.243 # "suspicious text message from a crypto platform called ShakePay"
 45.63.117.88 # u4.no
 45.66.228.248 # Binance
+45.66.228.255 # Phantom Technologies Inc phantom.app
 45.67.86.25 # stonewall.org.uk
 45.76.126.95 # HSBC Hong Kong
 45.76.95.134 # donya-e-eqtesad.com
