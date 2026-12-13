@@ -1144,6 +1144,7 @@
 65.20.103.236 # aljazeera.net
 65.21.179.255 # wsj.com
 65.21.48.238 # itexcgroup.com
+65.38.98.248 # USPS phishing verification
 66.151.33.226 # sputniknews.in
 66.23.193.126 # Interstellar
 66.245.194.10 # laborrights.org
