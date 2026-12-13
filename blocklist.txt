@@ -720,6 +720,7 @@
 207.57.133.227 # Apple / iCloud
 209.141.40.61 # pytorch.org
 209.38.194.217 # elpha.com
+209.38.211.7 # Deriv deriv.com
 209.38.234.73 # fardanews.com
 209.38.250.14 # concern.net
 209.38.38.51 # cesr.org
