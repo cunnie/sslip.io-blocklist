@@ -16,6 +16,7 @@
 # address or CIDR per line.
 
 101.32.189.230 # TikTok
+101.47.152.200 # Apple / App Store
 101.99.90.126 # Amazon
 103.137.249.70 # Dutch HTTP vulnerability
 103.137.250.60 # Dutch HTTP vulnerability
