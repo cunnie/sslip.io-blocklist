@@ -214,6 +214,7 @@
 14.225.205.16 # Yahoo!
 140.238.3.112 # usatoday.com
 140.245.214.116 # Kuwait Finance House
+140.82.121.3 # National Bank of Canada / National Bank of Canada
 140.82.39.13 # ekonomiveyatirim.com
 141.11.1.41 # Fraudulent ssh logins
 141.11.107.70 # Apple
