@@ -530,6 +530,7 @@
 185.200.177.152 # Dutch HTTP vulnerability
 185.200.178.167 # Dutch HTTP vulnerability
 185.214.108.239 # Apple
+185.215.180.52 # Facebook
 185.216.87.32 # Apple ID
 185.219.84.223 # cpimlm.org
 185.222.241.107 # pcgamer.com
