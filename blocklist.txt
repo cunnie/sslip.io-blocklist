@@ -487,6 +487,7 @@
 178.128.38.7 # gitlab-staging.riders.ai
 178.17.240.21 # ING Group www.ing.com
 178.20.47.52 # arriyadiyah.com
+178.215.238.239 # Crunchyroll crunchyroll.com
 178.236.246.214 # madmaxworld.tv
 178.32.224.219 # superuser.com
 178.62.196.150 # aljazeera.net
