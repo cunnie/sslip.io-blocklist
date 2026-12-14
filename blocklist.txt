@@ -1147,6 +1147,7 @@
 65.109.238.97 # heyatonline.ir
 65.20.103.236 # aljazeera.net
 65.21.179.255 # wsj.com
+65.21.185.71 # Poste Italiane, poste.it
 65.21.48.238 # itexcgroup.com
 65.38.98.248 # USPS phishing verification
 66.151.33.226 # sputniknews.in
