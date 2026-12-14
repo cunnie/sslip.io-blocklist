@@ -65,6 +65,7 @@
 104.36.84.146 # Vortex
 104.36.84.18 # .git is visible
 104.36.84.31 # microsoft.com
+107.172.159.5 # JS injection
 107.172.167.252 # doctorswithoutborders.org
 107.172.32.185 # arabnews.com
 107.174.102.113 # getsharex.com
