@@ -702,6 +702,7 @@
 200.72.0.210 # Vertiv
 201.34.147.209 # Dutch HTTP vulnerability
 202.79.166.195 # Twilio
+203.161.47.59 # Banco de Venezuela BDVenlínea
 204.152.217.239 # getdial.ai
 204.168.175.48 # Revolut
 204.168.197.239 # IAC Inc health.com
@@ -731,6 +732,7 @@
 209.38.38.51 # cesr.org
 209.38.39.210 # Dutch HTTP vulnerability
 209.54.104.181 # Apple
+209.74.71.140 # Banco de Venezuela BDVenlínea
 209.74.83.80 # Banco de Venezuela BDVenlínea
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
 209.74.85.34 # Banco de Venezuela BDVenlínea
