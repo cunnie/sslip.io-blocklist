@@ -1421,6 +1421,7 @@
 93.127.160.4 # apple.com
 93.127.223.129 # reliefweb.int
 93.127.223.24 # nginx HTTP/2 (CVE-2026-123007)
+93.152.213.29 # Gosuslugi (Госуслуги), the Unified Portal of Public Services of the Russian Federation gosuslugi.ru
 93.152.221.14 # betist.com
 93.188.161.162 # nypost.com
 93.88.74.138 # Dutch HTTP vulnerability
