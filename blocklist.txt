@@ -143,6 +143,7 @@
 13.140.209.227 # TikTok / TikTok Counterfeit
 13.140.225.108 # IAC Inc health.com
 13.141.51.26 # Apple
+13.143.189.231 # Gmail
 13.159.98.193 # Amazon
 13.205.89.0 # React CVE-2025-55182
 13.209.188.54 # mediamba.ssu.ac.kr
@@ -532,6 +533,7 @@
 185.19.40.164 # Phantom Technologies Inc phantom.app
 185.198.234.74 # u4.no
 185.198.57.133 # pogo.com
+185.199.158.143 # Anthropic Claude
 185.200.177.152 # Dutch HTTP vulnerability
 185.200.178.167 # Dutch HTTP vulnerability
 185.214.108.239 # Apple
@@ -559,6 +561,7 @@
 185.87.48.156 # penza-elegant.ru
 185.92.182.83 # Slack
 185.99.255.17 # Hook (?)
+187.124.170.245 # Slack
 187.124.208.142 # Centene Corporation ilmeridian.com
 187.124.214.30 # ? marked as "resolved"
 187.124.246.235 # Apple
@@ -896,6 +899,7 @@
 38.87.117.108 # "encourage users to deposit money and purchase so-called VIP products"
 4.236.165.11 # PayPal
 40.160.97.142 # Centene Corporation ilmeridian.com
+43.128.141.83 # Riot Games valorant
 43.134.66.67 # Netflix, https://nf-43-134-66-67.sslip.io/sg
 43.134.66.67/24 # Netflix
 43.134.85.95 # Circle Internet Financial, Inc. circle.com
