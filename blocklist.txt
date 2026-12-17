@@ -527,6 +527,7 @@
 185.150.190.113 # Triumph Labs, Inc. triumphlabs.com
 185.158.251.213 # A Phishing Command & Control Panel is an online interface used to set up, distribute, and receive stolen information from phishing campaigns.
 185.162.11.87 # Dutch HTTP vulnerability
+185.165.169.52 # Amazon www.amazon.com
 185.17.136.135 # ebaumsworld.com
 185.17.136.39 # ebaumsworld.com
 185.171.26.40 # jojobet.com
