@@ -1067,6 +1067,7 @@
 5.206.224.115 # ABNAMRO.nl
 5.250.187.205 # brave.com
 5.252.21.29 # giphy.com
+5.253.86.137 # La Bola Negra
 5.255.117.196 # eln-voces.com
 5.255.117.216 # soon.works
 5.42.102.77 # e4gl.com
