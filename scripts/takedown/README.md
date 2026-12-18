@@ -8,19 +8,21 @@ adds the IP address to `blocklist.txt`.
 
 ## How it works
 
-1. Searches Gmail once per source in `CONFIG.SOURCES`, up to 10 threads each:
-   - **PhishLabs:** `from:soc@phishlabs.com is:unread`. Sends the latest
+1. Searches Gmail once per source in `CONFIG.SOURCES`, up to 50 threads each.
+   Notices arrive through the `abuse@nono.io` Google Group. Each query matches the group (`list:abuse.nono.io`), and
+   the script keeps only threads whose original sender (`X-Original-Sender`) matches the source's `sender` pattern:
+   - **PhishLabs:** `soc@phishlabs.com`. Sends the latest
      message's subject and body to Gemini to extract `ip` and `target`.
-   - **Netcraft:** `from:netcraft.com filename:xarf.json is:unread`. Parses the
+   - **Netcraft:** any `@netcraft.com` address, with an `xarf.json` attachment. Parses the
      attached `xarf.json`: `ip` is `Report.SourceIp`, and `target` is
      `OnBehalfOf.ComplainantOrg` + " " + `OnBehalfOf.ComplainantOrgDomain`
      (for example `Apple Support Scams www.apple.com`).
-   - **NCSC:** `from:reports@ncsc.nl is:unread`. Reads the CSV between the
+   - **NCSC:** `reports@ncsc.nl`. Reads the CSV between the
      `#####################################` lines and takes every IP address
      in the `source.ip` column (normally the 2nd), changing underscores to dots
      (`201_34_147_209` → `201.34.147.209`) and dropping duplicates. `target` is
      always `Dutch HTTP vulnerability`. IPv4 only.
-   - **Doppel:** `from:takedowns@doppel.com is:unread`. Handles both kinds of
+   - **Doppel:** `takedowns@doppel.com`. Handles both kinds of
      Doppel notice:
      - Trademark: the site is on an `Infringing Site:` line, and `target` is
        the rights holder + " " + `Official Site:` (for example
@@ -32,7 +34,9 @@ adds the IP address to `blocklist.txt`.
      Each site is refanged (`deribit[.]65[.]109[.]236[.]128[.]nip[.]io/login`
      → `deribit.65.109.236.128.nip.io`), and the IP address embedded in the
      sslip.io/nip.io hostname is used.
-2. Uses the latest message's subject and sender as `subject` and `from`.
+
+2. Uses the latest matching message's subject and original sender as
+   `subject` and `from`.
 3. POSTs to `https://api.github.com/repos/cunnie/sslip.io-blocklist/dispatches`
    with `event_type: takedown` and a `client_payload` of `ip`, `target`,
    `subject` and `from`. An email with several IP addresses (NCSC) sends one

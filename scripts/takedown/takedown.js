@@ -1,10 +1,14 @@
 const CONFIG = {
-  // Each source finds unread notices from one sender and extracts
-  // { ips: [...], target }.
+  // Notices reach Gmail through the abuse@nono.io Google Group, which rewrites
+  // From: to "soc via abuse <abuse@nono.io>". The real sender survives
+  // in X-Original-Sender and Reply-To. So each source searches the group's
+  // unread mail (or mail sent to us directly) and keeps only the threads
+  // whose original sender matches `sender`, then extracts { ips: [...], target }.
   SOURCES: [
     {
       name: 'PhishLabs',
-      query: 'from:soc@phishlabs.com is:unread',
+      sender: /^soc@phishlabs\.com$/i,
+      query: '{from:soc@phishlabs.com list:abuse.nono.io} is:unread',
       extract: (msg) => {
         const result = extractDetailsWithGemini(msg.getSubject(), msg.getPlainBody());
         return result && { ips: [result.ip], target: result.target };
@@ -12,36 +16,45 @@ const CONFIG = {
     },
     {
       name: 'Netcraft',
-      query: 'from:netcraft.com filename:xarf.json is:unread',
+      sender: /@(?:[\w-]+\.)*netcraft\.com$/i,
+      query: '{from:netcraft.com list:abuse.nono.io} filename:xarf.json is:unread',
       extract: (msg, messages) => extractDetailsFromXarf(messages),
     },
     {
       name: 'NCSC',
-      query: 'from:reports@ncsc.nl is:unread',
+      sender: /^reports@ncsc\.nl$/i,
+      query: '{from:reports@ncsc.nl list:abuse.nono.io} is:unread',
       extract: (msg) => extractDetailsFromNcsc(msg.getPlainBody()),
     },
     {
       name: 'Doppel',
-      query: 'from:takedowns@doppel.com is:unread',
+      sender: /^takedowns@doppel\.com$/i,
+      query: '{from:takedowns@doppel.com list:abuse.nono.io} is:unread',
       extract: (msg) => extractDetailsFromDoppel(msg.getPlainBody()),
     },
   ],
+  // The group's other unread mail also matches each query, so look at more
+  // threads than we expect notices. Gmail returns newest first.
+  SEARCH_LIMIT: 50,
   GITHUB_OWNER: 'cunnie',
   GITHUB_REPO: 'sslip.io-blocklist',
 };
 
 function processTakedownNotices() {
   for (const source of CONFIG.SOURCES) {
-    const threads = GmailApp.search(source.query, 0, 10);
+    const threads = GmailApp.search(source.query, 0, CONFIG.SEARCH_LIMIT);
 
     for (const thread of threads) {
       const messages = thread.getMessages();
-      const latestMsg = messages[messages.length - 1];
+      const fromSender = messages.filter((m) => source.sender.test(originalSender(m)));
+      if (fromSender.length === 0) continue; // someone else's mail to the group
+
+      const latestMsg = fromSender[fromSender.length - 1];
       const subject = latestMsg.getSubject();
-      const from = latestMsg.getFrom();
+      const from = originalSender(latestMsg);
 
       try {
-        const extracted = source.extract(latestMsg, messages);
+        const extracted = source.extract(latestMsg, fromSender);
         const ips = (extracted?.ips || []).filter(Boolean).map((ip) => ip.trim());
         const validIps = ips.filter(isValidIp);
 
@@ -64,6 +77,14 @@ function processTakedownNotices() {
       }
     }
   }
+}
+
+// The address that actually sent a message, e.g. soc@phishlabs.com, even when
+// a Google Group has rewritten From: to "soc via abuse <abuse@nono.io>".
+function originalSender(msg) {
+  const raw = msg.getHeader('X-Original-Sender') || msg.getHeader('X-Original-From') || msg.getFrom();
+  const addr = raw.match(/<([^>]+)>/)?.[1] || raw;
+  return addr.trim().toLowerCase();
 }
 
 // Netcraft attaches an X-ARF report (xarf.json) to each takedown notice.
