@@ -722,6 +722,7 @@
 201.34.147.209 # Dutch HTTP vulnerability
 202.79.166.195 # Twilio
 203.161.39.132 # Banco de Venezuela BDVenlínea
+203.161.39.186 # Banco de Venezuela BDVenlínea
 203.161.47.59 # Banco de Venezuela BDVenlínea
 204.152.217.239 # getdial.ai
 204.168.175.48 # Revolut
