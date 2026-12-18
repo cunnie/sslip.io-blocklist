@@ -370,6 +370,7 @@
 160.238.36.220 # Wells Fargo / Wells Fargo Advisors
 161.35.74.213 # cs-app.xyz
 162.210.96.129 # microsoft 365
+162.243.10.203 # Banco de Venezuela BDVenlínea
 162.243.216.143 # TikTok
 162.33.177.74 # Paperless Post
 162.55.21.181 # khamenei.ir
@@ -761,6 +762,7 @@
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
 209.74.85.34 # Banco de Venezuela BDVenlínea
 209.74.85.97 # Banco de Venezuela BDVenlínea
+209.74.86.68 # Banco de Venezuela BDVenlínea
 212.108.83.24 # acquisition.com
 212.132.124.61 # key2gaming.com
 212.2.37.20 # JPMorgan Chase / Chase.com
