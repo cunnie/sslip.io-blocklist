@@ -708,6 +708,7 @@
 2.25.177.43 # OPORTUN NEW
 2.25.209.181 # BONDDESK
 2.26.123.138 # Telegram Mini App that offers gambling games
+2.27.4.204 # WhatsApp
 2.29.244.166 # Banco Millennium Atlântico
 2.31.70.37 # Kraken kraken.com
 2.31.85.158 # TELUS Agriculture telusagcg.com
