@@ -373,6 +373,7 @@
 162.210.96.129 # microsoft 365
 162.243.10.203 # Banco de Venezuela BDVenlínea
 162.243.216.143 # TikTok
+162.243.26.182 # Scotiabank / Scotiabank
 162.33.177.74 # Paperless Post
 162.55.21.181 # khamenei.ir
 163.245.209.194 # Huntington National Bank huntington.com
