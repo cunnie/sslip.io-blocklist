@@ -1008,6 +1008,7 @@
 46.17.101.214 # nytimes.com
 46.17.102.186 # cadenza.ir
 46.183.27.211 # akharinnews.com
+46.19.138.202 # Intuit Inc. mailchimp.com
 46.202.130.214 # VermoegensZentrum
 46.224.119.161 # React CVE-2025-55182
 46.225.230.37 # Unauthenticated SQL Injection (CVE-2026-72898)
