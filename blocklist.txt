@@ -1257,6 +1257,7 @@
 79.137.199.3 # iotdesignpro.com
 79.137.202.34 # "The Global Fund"
 79.137.202.87 # circumcision.org
+8.163.240.26 # orca.so
 8.209.115.155 # TikTok
 8.217.227.11 # Fidelity Institutional Asset Management fidelity.com
 8.222.135.173 # uzum market
