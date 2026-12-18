@@ -46,6 +46,7 @@
 104.207.70.204 # מנהרות הכרמל — חיפוש חשבוניות
 104.207.75.139 # TikTok / CapCut
 104.207.80.154 # Banco de Venezuela BDVenlínea
+104.207.81.94 # Banco de Venezuela BDVenlínea
 104.207.89.186 # bancodevenezuela.com
 104.207.89.219 # Microsoft
 104.207.90.68 # Banco de Venezuela BDVenlínea
@@ -349,6 +350,7 @@
 159.100.13.65 # Allianz Sigorta www.allianz.com.tr
 159.195.17.180 # Orca
 159.195.69.114 # React CVE-2025-55182
+159.198.39.242 # Banco de Venezuela BDVenlínea
 159.198.39.86 # Banco de Venezuela BDVenlínea
 159.198.43.109 # WhatsApp www.whatsapp.com
 159.198.47.54 # TikTok
@@ -757,6 +759,7 @@
 209.74.83.80 # Banco de Venezuela BDVenlínea
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
 209.74.85.34 # Banco de Venezuela BDVenlínea
+209.74.85.97 # Banco de Venezuela BDVenlínea
 212.108.83.24 # acquisition.com
 212.132.124.61 # key2gaming.com
 212.2.37.20 # JPMorgan Chase / Chase.com
