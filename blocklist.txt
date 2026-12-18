@@ -288,6 +288,7 @@
 146.235.246.49 # WhatsApp
 146.59.192.162 # privacytools.io
 146.70.157.96 # slack.com
+147.135.110.93 # Microsoft www.microsoft.com
 147.189.131.181 # coolmathgames.com
 147.45.43.91 # oca.org
 147.45.78.152 # tails.net
