@@ -1210,6 +1210,7 @@
 66.245.197.41 # emailaddresses.com
 66.42.51.234 # Notion Labs, Inc. notion.com
 66.42.57.227 # Uzum Market
+66.42.82.123 # Phantom Technologies Inc phantom.app
 66.94.120.142 # UPS
 68.164.4.22 # United Company for Financial Services tasheelfinance.com
 68.183.106.84 # EasyWeb Login
