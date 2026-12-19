@@ -1428,6 +1428,7 @@
 91.147.92.70 # React CVE-2025-55182
 91.192.22.46 # Orca Management Company orca.so
 91.192.81.2 # nypost.com
+91.199.133.145 # Swiss Post www.post.ch
 91.202.233.230 # Interac
 91.207.183.233 # slate.com
 91.210.169.16 # overwiki.ru
