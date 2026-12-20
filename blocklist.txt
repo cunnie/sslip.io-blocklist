@@ -563,6 +563,7 @@
 185.226.92.129 # metmuseum.org
 185.229.65.160 # ¿"benarponpombahk"?
 185.230.143.180 # jhu.edu
+185.230.55.145 # Coinbase Inc. coinbase.com
 185.231.59.15 # nginx HTTP/2 (CVE-2026-123007)
 185.231.59.152 # nginx HTTP/2 (CVE-2026-123007)
 185.234.21.160 # Citi
