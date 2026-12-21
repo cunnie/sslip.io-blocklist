@@ -1020,6 +1020,7 @@
 45.87.41.92 # pogo.com
 45.87.43.205 # TikTok Business Center
 45.88.186.173 # Scotiabank
+45.9.156.209 # Command & Control (C2) server
 45.9.250.228 # arabnews.com
 45.90.237.175 # Spotify
 45.91.138.110 # BMO Financial Group
