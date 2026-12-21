@@ -741,6 +741,7 @@
 203.161.39.186 # Banco de Venezuela BDVenlínea
 203.161.47.234 # Banco de Venezuela BDVenlínea
 203.161.47.59 # Banco de Venezuela BDVenlínea
+203.161.52.90 # Trezor trezor.io
 204.152.217.239 # getdial.ai
 204.168.175.48 # Revolut
 204.168.197.239 # IAC Inc health.com
