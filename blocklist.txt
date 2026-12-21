@@ -1054,6 +1054,7 @@
 47.79.86.23 # Chilean gov't
 47.83.173.13 # GitHub github.com
 47.84.49.45 # uzum market
+48.102.136.90 # Matonee Inc. (DBA “Aptos Labs”) shelby.xyz
 48.216.217.16 # coinbase
 49.12.0.222 # catholicsforchoice.org
 49.12.103.72 # reliefweb.int
