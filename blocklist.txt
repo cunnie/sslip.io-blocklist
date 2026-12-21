@@ -269,6 +269,7 @@
 144.172.64.31 # Shopee
 144.172.94.210 # Interac
 144.202.10.114 # deerhunterforum.com
+144.202.25.180 # Banco de Venezuela BDVenlínea
 144.217.18.111 # wickr.com
 144.24.3.30 # React CVE-2025-55182
 144.24.57.205 # "Your version of Ghost is vulnerable to a critical SQL injection vulnerability"
@@ -331,6 +332,7 @@
 152.53.47.35 # theintercept.com
 152.70.94.211 # muckrock.com
 153.76.167.42 # Abu Dhabi National Oil Company
+153.79.248.103 # Banco de Venezuela BDVenlínea
 153.79.249.31 # Banco de Venezuela BDVenlínea
 154.12.61.243 # tvb.com
 154.13.7.222 # TikTok shop
@@ -742,7 +744,9 @@
 202.79.166.195 # Twilio
 203.161.39.132 # Banco de Venezuela BDVenlínea
 203.161.39.186 # Banco de Venezuela BDVenlínea
+203.161.47.146 # Banco de Venezuela BDVenlínea
 203.161.47.234 # Banco de Venezuela BDVenlínea
+203.161.47.245 # Banco de Venezuela BDVenlínea
 203.161.47.59 # Banco de Venezuela BDVenlínea
 203.161.52.90 # Trezor trezor.io
 204.152.217.239 # getdial.ai
@@ -991,6 +995,7 @@
 45.252.183.181 # out.com
 45.252.183.185 # nbcnews.com
 45.32.104.26 # Robinhood (?)
+45.32.222.45 # Banco de Venezuela BDVenlínea
 45.32.223.5 # Wells Fargo — my bank!
 45.38.3.121 # Netflix
 45.59.118.106 # hootsuite.com
