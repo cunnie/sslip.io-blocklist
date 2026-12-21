@@ -773,6 +773,7 @@
 209.38.39.210 # Dutch HTTP vulnerability
 209.54.104.181 # Apple
 209.74.71.140 # Banco de Venezuela BDVenlínea
+209.74.81.149 # Banco de Venezuela BDVenlínea
 209.74.83.80 # Banco de Venezuela BDVenlínea
 209.74.85.170 # Banco de Venezuela BDVenlínea
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
