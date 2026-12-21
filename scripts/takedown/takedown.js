@@ -18,7 +18,15 @@ const CONFIG = {
       name: 'Netcraft',
       sender: /@(?:[\w-]+\.)*netcraft\.com$/i,
       query: '{from:netcraft.com list:abuse.nono.io} filename:xarf.json is:unread',
-      extract: (msg, messages) => extractDetailsFromXarf(messages),
+      extract: (msg, messages) => {
+        const result = extractDetailsFromXarf(messages);
+        // The body lists each site with its IP in brackets: use those if the
+        // xarf.json yielded none.
+        if (result && result.ips.filter(Boolean).length === 0) {
+          result.ips = extractBracketedIps(msg.getPlainBody());
+        }
+        return result;
+      },
     },
     {
       name: 'NCSC',
@@ -133,6 +141,15 @@ function extractDetailsFromXarf(messages) {
   return { ips: [ip], target };
 }
 
+// Netcraft's body lists each site as "hxxps://host/path [23.26.237.223]".
+function extractBracketedIps(body) {
+  const ips = new Set();
+  for (const m of body.matchAll(/^\s*hxxps?\S*\s+\[([0-9a-fA-F:.]+)\]\s*$/gm)) {
+    if (isValidIp(m[1])) ips.add(m[1]);
+  }
+  return [...ips];
+}
+
 // NCSC reports list affected hosts in a CSV between two lines of #####...
 // The source.ip column (normally the 2nd) holds IPv4 addresses with
 // underscores instead of dots, e.g. 201_34_147_209.
@@ -203,11 +220,16 @@ function hostnameFromDefangedUrl(url) {
 
 // Pulls the embedded IP from an sslip.io/nip.io hostname, e.g.
 // 1.2.3.4.sslip.io, www.1-2-3-4.sslip.io, foo-1.2.3.4.nip.io,
-// 2001-db8--1.sslip.io. Returns null if there isn't one.
+// g.642b336ba50306edfe.171aeddf.nip.io (hex: 0x17.0x1a.0xed.0xdf =
+// 23.26.237.223), 2001-db8--1.sslip.io. Returns null if there isn't one.
 function ipFromSslipHostname(hostname) {
   const ipv4 = hostname.match(/(?:^|[.-])(\d{1,3}(?:[.-]\d{1,3}){3})\.(?:sslip|nip)\.io$/);
   if (ipv4) {
     return ipv4[1].replace(/-/g, '.');
+  }
+  const hex = hostname.match(/(?:^|[.-])([0-9a-f]{8})\.(?:sslip|nip)\.io$/);
+  if (hex) {
+    return hex[1].match(/../g).map((b) => parseInt(b, 16)).join('.');
   }
   const ipv6 = hostname.match(/(?:^|\.)([0-9a-f]*-[0-9a-f-]*)\.sslip\.io$/);
   if (ipv6) {
