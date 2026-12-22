@@ -48,6 +48,7 @@
 104.207.75.139 # TikTok / CapCut
 104.207.80.154 # Banco de Venezuela BDVenlínea
 104.207.81.94 # Banco de Venezuela BDVenlínea
+104.207.89.124 # Banco de Venezuela BDVenlínea
 104.207.89.186 # bancodevenezuela.com
 104.207.89.219 # Microsoft
 104.207.90.68 # Banco de Venezuela BDVenlínea
