@@ -1350,6 +1350,7 @@
 82.25.34.83 # UNFPA
 82.25.39.168 # "redirects to a Russian App download site" "it does look phish-y"
 82.25.46.0/24 # United Company for Financial Services https://www.tasheelfinance.com/
+82.25.77.74 # Amazon www.amazon.com
 83.147.18.105 # Adobe phish
 83.171.248.152 # Montepio bancomontepio.pt
 83.217.9.85 # apt.ch
