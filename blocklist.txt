@@ -180,6 +180,7 @@
 134.209.228.38 # afilmywap.org.tw
 134.209.31.184 # gallerina-egypt.com
 135.126.196.143 # Paperless Post paperlesspost.com
+135.126.225.243 # Paperless Post
 135.148.113.128 # support.mozilla.org
 135.181.109.197 # projectveritas.com
 135.181.157.72 # waqfeya.net
