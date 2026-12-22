@@ -40,6 +40,12 @@ const CONFIG = {
       query: '{from:takedowns@doppel.com list:abuse.nono.io} is:unread',
       extract: (msg) => extractDetailsFromDoppel(msg.getPlainBody()),
     },
+    {
+      name: 'ZeroFox',
+      sender: /@zerofoxtakedowns\.com$/i,
+      query: '{from:zerofoxtakedowns.com list:abuse.nono.io} is:unread',
+      extract: (msg) => extractDetailsFromZeroFox(msg.getPlainBody(), msg.getReplyTo()),
+    },
   ],
   // The group's other unread mail also matches each query, so look at more
   // threads than we expect notices. Gmail returns newest first.
@@ -201,6 +207,29 @@ function extractDetailsFromDoppel(body) {
     body.match(/is using\s+(.+?)\s+trademark/i)
   )?.[1].replace(/\s+/g, ' ');
   const target = [owner, official].filter(Boolean).join(' ');
+
+  return { ips: [...ips], target };
+}
+
+// ZeroFox notices list the site(s) after "Offending URL(s):", e.g.
+// http://whoop-private.137.74.40.27.sslip.io, possibly defanged, several
+// per line or one per line until a blank line. The IP to block is the one
+// embedded in the hostname; the "Resolved IP address:" line isn't used,
+// for the same reason as Doppel's "Domain IP Address:". target is the brand
+// in "is authorized by WHOOP to pursue...", falling back to the tag in the
+// Reply-To address, e.g. disruption+WHOOP-T7974648@zerofoxtakedowns.com.
+function extractDetailsFromZeroFox(body, replyTo) {
+  const ips = new Set();
+  const list = body.match(/^[ \t]*Offending URLs?(?:\(s\))?:[ \t]*([\s\S]*?)(?:\r?\n[ \t]*\r?\n|(?![\s\S]))/im)?.[1] || '';
+  for (const site of list.split(/[\s,]+/).filter(Boolean)) {
+    const ip = ipFromSslipHostname(hostnameFromDefangedUrl(site));
+    if (ip) ips.add(ip);
+  }
+
+  const target =
+    body.match(/is authorized by\s+(.+?)\s+to pursue/i)?.[1].replace(/\s+/g, ' ') ||
+    (replyTo || '').match(/\+([^@>]+?)(?:-T\d+)?@zerofoxtakedowns\.com/i)?.[1] ||
+    '';
 
   return { ips: [...ips], target };
 }
