@@ -725,6 +725,7 @@
 2.29.244.166 # Banco Millennium Atlântico
 2.31.70.37 # Kraken kraken.com
 2.31.85.158 # TELUS Agriculture telusagcg.com
+2.59.183.28 # DHL dhl.com
 20.119.100.146 # Costco
 20.119.57.19 # Costco
 20.124.191.59 # Costco
