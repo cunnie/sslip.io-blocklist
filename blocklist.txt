@@ -542,6 +542,7 @@
 181.214.208.102 # telegram
 184.174.96.189 # mozilla.org
 185.106.94.156 # indiatimes.com
+185.112.59.246 # Kraken kraken.com
 185.113.223.164 # mstdn.jp
 185.140.12.132 # telegram
 185.146.234.250 # Robinhood Markets, Inc.
