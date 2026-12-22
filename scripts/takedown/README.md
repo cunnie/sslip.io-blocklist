@@ -1,7 +1,7 @@
 # Takedown notice processor (Google Apps Script)
 
 `takedown.js` runs in Google Apps Script with access to the abuse mailbox. It
-finds unread takedown notices from PhishLabs, Netcraft, Doppel, ZeroFox and the Dutch NCSC,
+finds unread takedown notices from PhishLabs, Netcraft, Doppel, ZeroFox, Hispasec and the Dutch NCSC,
 pulls out the offending IP addresses and target brand, and sends a `repository_dispatch`
 event to GitHub Actions [takedown workflow](../../.github/workflows/README.md) then
 adds the IP address to `blocklist.txt`.
@@ -41,6 +41,12 @@ adds the IP address to `blocklist.txt`.
      `Resolved IP address:` line. `target` is the brand from "is authorized by
      WHOOP to pursue…" (for example `WHOOP`), or failing that the tag in the
      `Reply-To:` address.
+   - **Hispasec:** `abuse-team@hispasec.com`. Takes every `* ` bullet after
+     `URLs:` (refanged, e.g. `hxxps://lp4-153-79-250-183[.]sslip[.]io/`) and
+     uses the IP address embedded in each sslip.io/nip.io hostname, ignoring
+     the `IP address:` line. The notice names no brand, so `target` is the
+     bulleted site(s) after `The official site(s) is(are):` (for example
+     `www.bancodevenezuela.com`).
 
 2. Uses the latest matching message's subject and original sender as
    `subject` and `from`.

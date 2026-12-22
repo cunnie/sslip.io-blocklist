@@ -46,6 +46,12 @@ const CONFIG = {
       query: '{from:zerofoxtakedowns.com list:abuse.nono.io} is:unread',
       extract: (msg) => extractDetailsFromZeroFox(msg.getPlainBody(), msg.getReplyTo()),
     },
+    {
+      name: 'Hispasec',
+      sender: /^abuse-team@hispasec\.com$/i,
+      query: '{from:abuse-team@hispasec.com list:abuse.nono.io} is:unread',
+      extract: (msg) => extractDetailsFromHispasec(msg.getPlainBody()),
+    },
   ],
   // The group's other unread mail also matches each query, so look at more
   // threads than we expect notices. Gmail returns newest first.
@@ -232,6 +238,39 @@ function extractDetailsFromZeroFox(body, replyTo) {
     '';
 
   return { ips: [...ips], target };
+}
+
+// Hispasec notices list the site(s) as "* " bullets after "URLs:", e.g.
+// "* hxxps://lp4-153-79-250-183[.]sslip[.]io/", and the impersonated site(s)
+// as bullets after "The official site(s) is(are):", e.g.
+// "* www.bancodevenezuela.com". The IP to block is the one embedded in each
+// hostname; the "IP address:" line isn't used, for the same reason as
+// Doppel's "Domain IP Address:". The notice names no brand, so target is the
+// official site(s), space-separated.
+function extractDetailsFromHispasec(body) {
+  const ips = new Set();
+  for (const site of bulletsAfter(body, /^[ \t]*URLs:[ \t]*$/im)) {
+    const ip = ipFromSslipHostname(hostnameFromDefangedUrl(site));
+    if (ip) ips.add(ip);
+  }
+
+  const official = bulletsAfter(body, /^[ \t]*The official site\(s\) is\(are\):[ \t]*$/im)
+    .map((site) => hostnameFromDefangedUrl(site));
+  return { ips: [...ips], target: [...new Set(official)].join(' ') };
+}
+
+// The "* item" lines that follow the line matching `heading`, skipping blank
+// lines before the first item and stopping at the first other line.
+function bulletsAfter(body, heading) {
+  const m = heading.exec(body);
+  if (!m) return [];
+  const items = [];
+  for (const line of body.slice(m.index + m[0].length).split(/\r?\n/)) {
+    const item = line.match(/^[ \t]*[*\-•][ \t]+(\S+)/);
+    if (item) items.push(item[1]);
+    else if (line.trim() !== '' || items.length > 0) break;
+  }
+  return items;
 }
 
 // hxxp[://]72[.]60[.]112[.]232[.]sslip[.]io/path → 72.60.112.232.sslip.io
