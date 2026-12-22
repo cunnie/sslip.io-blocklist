@@ -335,9 +335,15 @@
 152.53.47.35 # theintercept.com
 152.70.94.211 # muckrock.com
 153.76.167.42 # Abu Dhabi National Oil Company
+153.79.228.62 # Banco de Venezuela BDVenlínea
 153.79.248.103 # Banco de Venezuela BDVenlínea
 153.79.249.31 # Banco de Venezuela BDVenlínea
+153.79.250.11 # Banco de Venezuela BDVenlínea
+153.79.250.143 # Banco de Venezuela BDVenlínea
+153.79.250.154 # Banco de Venezuela BDVenlínea
 153.79.250.183 # Banco de Venezuela BDVenlínea
+153.79.250.183 # Banco de Venezuela BDVenlínea
+153.79.250.234 # Banco de Venezuela BDVenlínea
 154.12.61.243 # tvb.com
 154.13.7.222 # TikTok shop
 154.16.16.103 # doctorswithoutborders.org
@@ -383,6 +389,7 @@
 160.119.71.4 # Apple / iCloud
 160.187.23.71 # DigitalDir
 160.238.36.220 # Wells Fargo / Wells Fargo Advisors
+161.22.45.187 # Banco de Venezuela BDVenlínea
 161.35.74.213 # cs-app.xyz
 162.210.96.129 # microsoft 365
 162.243.10.203 # Banco de Venezuela BDVenlínea
