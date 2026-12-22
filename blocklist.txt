@@ -1165,6 +1165,7 @@
 51.178.36.27 # TikTok
 51.195.150.117 # gov.uh
 51.222.206.184 # Anthropic
+51.79.220.203 # Standard Bank (Zaire)
 51.79.38.120 # INFO-YATIRIM infoyatirimfx.com
 51.79.38.248 # INFO-YATIRIM infoyatirimfx.com
 51.89.156.250 # fosfeminista.org
