@@ -396,6 +396,7 @@
 162.243.216.143 # TikTok
 162.243.26.182 # Scotiabank / Scotiabank
 162.33.177.74 # Paperless Post
+162.35.60.225 # foto-tip.pl
 162.55.21.181 # khamenei.ir
 163.245.209.194 # Huntington National Bank huntington.com
 164.132.76.71 # Crédit Agricole
