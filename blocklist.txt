@@ -336,6 +336,7 @@
 153.76.167.42 # Abu Dhabi National Oil Company
 153.79.248.103 # Banco de Venezuela BDVenlínea
 153.79.249.31 # Banco de Venezuela BDVenlínea
+153.79.250.183 # Banco de Venezuela BDVenlínea
 154.12.61.243 # tvb.com
 154.13.7.222 # TikTok shop
 154.16.16.103 # doctorswithoutborders.org
