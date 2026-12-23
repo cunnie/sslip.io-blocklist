@@ -636,6 +636,7 @@
 189.105.38.129 # Moroccan bank Saham Bank sahambank.com
 189.105.41.223 # Madison Square Garden Sports Corp. thesphere.com
 190.102.42.24 # WhatsApp
+191.40.41.224 # Orca Management Company orca.so
 192.119.64.121 # moeclipse.org
 192.145.236.112 # Costco
 192.163.161.150 # TikTok
