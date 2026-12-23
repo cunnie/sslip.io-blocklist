@@ -401,6 +401,7 @@
 162.35.60.225 # foto-tip.pl
 162.55.21.181 # khamenei.ir
 163.245.209.194 # Huntington National Bank huntington.com
+163.5.153.20 # Microsoft www.microsoft.com
 164.132.76.71 # Crédit Agricole
 164.90.187.137 # ekoyapidergisi.org
 164.90.211.63 # drudgereport.com
