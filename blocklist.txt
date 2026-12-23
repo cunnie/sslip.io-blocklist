@@ -1189,6 +1189,7 @@
 54.234.5.223 # ticketmaster
 54.36.119.4 # nypost.com
 57.128.107.209 # wickr.com
+57.129.178.55 # Управляющая компания "Кристалл trademark infringement
 57.155.183.218 # React CVE-2025-55182
 57.180.206.7 # infini-cloud.net
 62.113.255.125 # pogo.com
