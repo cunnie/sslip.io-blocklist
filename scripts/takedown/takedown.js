@@ -52,6 +52,13 @@ const CONFIG = {
       query: '{from:abuse-team@hispasec.com list:abuse.nono.io} is:unread',
       extract: (msg) => extractDetailsFromHispasec(msg.getPlainBody()),
     },
+    {
+      name: 'ChainPatrol',
+      // They send from takedowns@chainpatrol.email.chainpatrol.io.
+      sender: /@(?:[\w-]+\.)*chainpatrol\.io$/i,
+      query: '{from:chainpatrol.io list:abuse.nono.io} is:unread',
+      extract: (msg) => extractDetailsFromChainPatrol(msg.getPlainBody()),
+    },
   ],
   // The group's other unread mail also matches each query, so look at more
   // threads than we expect notices. Gmail returns newest first.
@@ -271,6 +278,30 @@ function bulletsAfter(body, heading) {
     else if (line.trim() !== '' || items.length > 0) break;
   }
   return items;
+}
+
+// ChainPatrol notices are a table of "Label: value" lines, e.g.
+// "Domain: trustwallet[.]security[.]31[.]70[.]151[.]166[.]nip[.]io",
+// "Phishing URL: hxxps[://]trustwallet[.]security[.]31[.]70[.]151[.]166[.]nip[.]io",
+// "Target brand: Trust Wallet" and "Legitimate URL: trustwallet.com".
+// The IP to block is the one embedded in each Domain / Phishing URL
+// hostname; the "Hosting / IP:" line isn't used, for the same reason as
+// Doppel's "Domain IP Address:". target is the brand plus its legitimate
+// site, e.g. "Trust Wallet trustwallet.com".
+function extractDetailsFromChainPatrol(body) {
+  const ips = new Set();
+  for (const m of body.matchAll(/^[ \t]*(?:Domain|Phishing URL)s?:[ \t]*(.+)$/gim)) {
+    for (const site of m[1].split(/[\s,]+/).filter(Boolean)) {
+      const ip = ipFromSslipHostname(hostnameFromDefangedUrl(site));
+      if (ip) ips.add(ip);
+    }
+  }
+
+  const brand = body.match(/^[ \t]*Target brand:[ \t]*(.+?)[ \t]*$/im)?.[1];
+  const legit = body.match(/^[ \t]*Legitimate URL:[ \t]*(\S+)/im)?.[1];
+  const target = [brand, legit && hostnameFromDefangedUrl(legit)].filter(Boolean).join(' ');
+
+  return { ips: [...ips], target };
 }
 
 // hxxp[://]72[.]60[.]112[.]232[.]sslip[.]io/path → 72.60.112.232.sslip.io
