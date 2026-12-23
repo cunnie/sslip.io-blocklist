@@ -36,6 +36,7 @@
 103.75.199.87 # arachemishop.com
 103.82.195.192 # TikTok
 103.90.75.38 # Dutch HTTP vulnerability
+104.105.201.89 # Mirai C2
 104.156.225.37 # forums.prsguitars.com
 104.167.215.178 # now.gg
 104.168.101.22 # Wells Fargo
