@@ -53,7 +53,9 @@
 104.207.89.124 # Banco de Venezuela BDVenlínea
 104.207.89.186 # bancodevenezuela.com
 104.207.89.219 # Microsoft
+104.207.90.22 # Banco de Venezuela BDVenlínea
 104.207.90.68 # Banco de Venezuela BDVenlínea
+104.207.93.125 # Banco de Venezuela BDVenlínea
 104.223.20.106 # Navy Federal Credit Union navyfederal.org
 104.233.194.10 # TikTok
 104.234.11.35 # camspark.com
