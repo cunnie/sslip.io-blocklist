@@ -903,6 +903,7 @@
 31.220.87.136 # Indusind Bank
 31.56.113.98 # Slack
 31.57.201.80 # Tasheel
+31.59.120.250 # Scotiabank / Scotiabank
 31.59.175.51 # Alchemy Insights, Inc. alchemy.com
 31.59.209.5 # AutoTrader (Cox Auto)
 31.70.151.166 # Trust Wallet trustwallet.com
