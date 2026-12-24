@@ -324,6 +324,7 @@
 15.235.207.99 # ghost.org
 15.235.86.211 # Wells Fargo
 150.40.98.70 # Hana 1Q (하나인큐 / 하나원큐) South Korean banking service (Hana Bank)
+151.241.173.243 # FedEx
 151.242.165.32 # nginx HTTP/2 (CVE-2026-123007)
 151.242.63.129 # Apple / iCloud
 151.243.190.72 # Robinhood
