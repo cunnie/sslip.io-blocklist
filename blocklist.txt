@@ -1091,6 +1091,7 @@
 46.4.98.13 # Bank of America
 46.62.216.152 # Universal Navigation Inc. (DBA “Uniswap Labs”)
 46.8.236.174 # fardanews.com
+47.100.174.98 # SpaceX
 47.236.160.90 # uzum market
 47.245.106.224 # uzum market
 47.245.54.43 # TD Ameritrade WebBroker Login
