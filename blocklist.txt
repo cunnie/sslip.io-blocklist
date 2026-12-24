@@ -820,6 +820,7 @@
 212.132.124.61 # key2gaming.com
 212.2.37.20 # JPMorgan Chase / Chase.com
 212.24.110.231 # seclists.org
+212.28.190.219 # SpaceX
 212.60.151.88 # nginx HTTP/2 (CVE-2026-123007)
 212.64.193.246 # ebaumsworld.com
 212.64.193.61 # ebaumsworld.com
