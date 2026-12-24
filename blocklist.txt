@@ -932,6 +932,7 @@
 34.41.213.207 # Navy Federal Credit Union navyfederal.org
 34.42.31.76 # Intuit Inc quickbooks.intuit.com
 34.49.122.129 # Telus
+34.72.254.53 # Trust Wallet trustwallet.com
 34.80.136.10 # arabnews.com
 34.93.186.64 # Fairfax County Public Schools System armstronges.fcps.edu
 35.176.194.163 # .gov.uk grants center of excellence
