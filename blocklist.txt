@@ -912,6 +912,7 @@
 31.70.151.166 # Trust Wallet trustwallet.com
 31.70.153.49 # State Street / Charles River Development
 31.70.83.37 # Notion Labs, Inc. notion.com
+31.76.100.108 # Russian site
 31.76.240.211 # "a bot selling drugs"
 31.76.39.246 # nginx HTTP/2 (CVE-2026-123007)
 32.186.93.121 # Langley FCU Banking
