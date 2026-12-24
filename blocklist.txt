@@ -1218,6 +1218,7 @@
 64.176.189.63 # climaterealityproject.org
 64.176.22.9 # City National Bank of Sulphur Springs / City National Bank of Sulphur Springs
 64.176.5.116 # Ramp Chile
+64.177.47.50 # Apple / Apple ID
 64.177.55.199 # Banco de Venezuela BDVenlínea
 64.188.74.204 # Apple / iCloud
 64.205.112.11 # DHL
