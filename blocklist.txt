@@ -1448,6 +1448,7 @@
 88.99.21.170 # csmonitor.com
 89.107.62.251 # limetorrents.lol
 89.110.65.182 # apple.com
+89.110.66.19 # malware
 89.116.181.34 # nginx HTTP/2 (CVE-2026-123007)
 89.117.120.150 # nginx HTTP/2 (CVE-2026-123007)
 89.125.209.243 # Citadel LLC citadel.com
