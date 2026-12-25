@@ -552,6 +552,7 @@
 178.79.142.33 # aljazeera.net
 178.95.176.51 # DHL
 178.95.176.52 # DHL
+179.253.108.86 # Desjardins / Desjardins
 179.43.140.198 # Allica Bank
 179.43.175.10 # Revolut
 179.43.175.22 # command and control endpoint
