@@ -1214,6 +1214,7 @@
 57.129.178.55 # Управляющая компания "Кристалл trademark infringement
 57.155.183.218 # React CVE-2025-55182
 57.180.206.7 # infini-cloud.net
+58.250.104.155 # CMB Wing Lung Bank
 62.113.255.125 # pogo.com
 62.171.130.122 # https://pagos.acueducto.com.co/
 62.171.131.88 # Lloyd's Register Group Limited isfwatchkeeper.com
