@@ -751,6 +751,7 @@
 2.25.177.43 # OPORTUN NEW
 2.25.209.181 # BONDDESK
 2.26.123.138 # Telegram Mini App that offers gambling games
+2.26.72.181 # Intuit Inc. intuit.com
 2.27.14.231 # some Russian site
 2.27.4.204 # WhatsApp
 2.29.244.166 # Banco Millennium Atlântico
