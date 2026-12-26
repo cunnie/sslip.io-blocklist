@@ -430,6 +430,7 @@
 164.92.172.100 # slate.com
 164.92.225.172 # mp4moviez.legal
 165.154.235.190 # Optimum
+165.154.235.222 # Amazon www.amazon.com
 165.22.1.235 # Microsoft
 165.22.18.3 # musicema.com
 165.22.206.116 # Endesa, Enel S.p.A., Enel Group
