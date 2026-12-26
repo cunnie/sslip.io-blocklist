@@ -1595,6 +1595,7 @@
 95.217.232.185 # mama.tv
 95.217.99.94 # gamespot.com
 96.252.81.211 # phishing redirect
+96.62.103.23 # Unified Portal of Public Services of the Russian Federation Gosuslugi (Госуслуги) gosuslugi.ru
 96.9.125.197 # web shell
 98.158.28.139 # TikTok
 98.158.28.140 # TikTok
