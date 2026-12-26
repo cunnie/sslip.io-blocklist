@@ -1328,6 +1328,7 @@
 77.110.114.149 # Robinhood Markets, Inc.
 77.216.140.181 # Phantom Technologies Inc phantom.app
 77.216.188.82 # Universal Navigation Inc. (DBA “Uniswap Labs”) uniswap.io
+77.216.198.255 # IAC Inc health.com
 77.216.240.25 # The Bank of Punjab bop.com.pk
 77.221.136.77 # firstpost.com
 77.221.136.78 # worldhealth.net
