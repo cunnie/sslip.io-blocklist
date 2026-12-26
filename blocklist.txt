@@ -590,6 +590,7 @@
 185.198.234.74 # u4.no
 185.198.57.133 # pogo.com
 185.199.158.143 # Anthropic Claude
+185.2.100.133 # Polymarket polymarket.com
 185.200.177.152 # Dutch HTTP vulnerability
 185.200.178.167 # Dutch HTTP vulnerability
 185.214.108.239 # Apple
