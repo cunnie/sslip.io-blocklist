@@ -900,6 +900,7 @@
 23.254.161.20 # 2shared.com
 23.26.237.223 # Microsoft www.microsoft.com
 23.27.202.35 # Apple Online Store
+23.83.114.86 # F6 f6.ru
 23.88.103.245 # laughfactory.com
 23.94.174.148 # nbcnews.com
 23.94.251.144 # Paperless Post & Google
