@@ -539,6 +539,7 @@
 176.58.111.183 # this-person-does-not-exist.com
 176.65.148.25 # Dutch HTTP vulnerability
 177.128.208.45 # Interisk StrategyOS X
+177.3.43.170 # TikTok / TikTok Counterfeit
 178.104.254.47 # health.com
 178.104.55.19 # Raydium raydium.io
 178.104.90.18 # kraken.com
