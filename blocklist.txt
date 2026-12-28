@@ -364,6 +364,7 @@
 153.79.250.183 # Banco de Venezuela BDVenlínea
 153.79.250.183 # Banco de Venezuela BDVenlínea
 153.79.250.234 # Banco de Venezuela BDVenlínea
+153.79.250.32 # Banco de Venezuela BDVenlínea
 153.79.250.85 # Banco de Venezuela BDVenlínea
 154.12.61.243 # tvb.com
 154.13.7.222 # TikTok shop
