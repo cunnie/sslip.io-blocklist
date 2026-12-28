@@ -1431,6 +1431,7 @@
 83.171.248.152 # Montepio bancomontepio.pt
 83.217.9.85 # apt.ch
 84.200.24.243 # Microsoft
+84.21.189.135 # MetaMask 🦊 metamask.io
 84.32.100.30 # speakeasy / fusionconnect
 84.32.190.7 # slate.com
 84.46.239.203 # nginx HTTP/2 (CVE-2026-123007)
