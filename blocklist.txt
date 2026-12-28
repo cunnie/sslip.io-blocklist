@@ -290,6 +290,7 @@
 144.31.14.205 # Dutch HTTP vulnerability
 144.31.14.212 # Slack
 144.31.234.53 # Fox News
+144.31.236.122 # Trust Wallet trustwallet.com
 144.31.247.106 # Slack
 144.31.79.72 # Microsoft
 144.91.124.166 # denial-of-service sentry.io
