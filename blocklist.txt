@@ -53,6 +53,7 @@
 104.207.81.94 # Banco de Venezuela BDVenlínea
 104.207.89.124 # Banco de Venezuela BDVenlínea
 104.207.89.186 # bancodevenezuela.com
+104.207.89.196 # Banco de Venezuela BDVenlínea
 104.207.89.219 # Microsoft
 104.207.90.153 # Banco de Venezuela BDVenlínea
 104.207.90.192 # Banco de Venezuela BDVenlínea
@@ -804,6 +805,7 @@
 202.155.9.51 # Chase Bank chase.com
 202.207.12.160 # China Education and Research Network (中国教育和科研计算机网)
 202.79.166.195 # Twilio
+203.161.39.124 # Banco de Venezuela BDVenlínea
 203.161.39.132 # Banco de Venezuela BDVenlínea
 203.161.39.186 # Banco de Venezuela BDVenlínea
 203.161.47.146 # Banco de Venezuela BDVenlínea
