@@ -57,7 +57,7 @@ adds the IP address to `blocklist.txt`.
 
 2. Uses the latest matching message's subject and original sender as
    `subject` and `from`.
-3. POSTs to `https://api.github.com/repos/cunnie/sslip.io-blocklist/dispatches`
+3. POSTs to `https://api.github.com/repos/nip-io/blocklist/dispatches`
    with `event_type: takedown` and a `client_payload` of `ip`, `target`,
    `subject` and `from`. An email with several IP addresses (NCSC) sends one
    dispatch with them space-separated in `ip`, so none are lost to the
@@ -88,7 +88,11 @@ put them in the source code.
 
 | Property         | What it is                                                                                                                                                     |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `GITHUB_TOKEN`   | A GitHub fine-grained personal access token limited to `cunnie/sslip.io-blocklist`, with **Contents: Read and write**. A classic token needs the `repo` scope. |
+| `GITHUB_TOKEN`   | A GitHub fine-grained personal access token limited to `nip-io/blocklist`, with **Contents: Read and write**. A classic token needs the `repo` scope.          |
 | `GEMINI_API_KEY` | A Gemini API key from <https://aistudio.google.com/apikey>. Use whatever property name your `extractDetailsWithGemini` reads.                                  |
 
-Create the GitHub token at <https://github.com/settings/personal-access-tokens>.
+Create the GitHub token at
+<https://github.com/settings/personal-access-tokens>. Set its **Resource
+owner** to `nip-io`, not your personal account: a token owned by a personal
+account gets a 403 ("Resource not accessible by personal access token"), and
+the owner can't be changed after the token is created.

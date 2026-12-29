@@ -63,8 +63,8 @@ const CONFIG = {
   // The group's other unread mail also matches each query, so look at more
   // threads than we expect notices. Gmail returns newest first.
   SEARCH_LIMIT: 50,
-  GITHUB_OWNER: 'cunnie',
-  GITHUB_REPO: 'sslip.io-blocklist',
+  GITHUB_OWNER: 'nip-io',
+  GITHUB_REPO: 'blocklist',
 };
 
 function processTakedownNotices() {

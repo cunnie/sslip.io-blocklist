@@ -1,6 +1,6 @@
 # sslip.io-blocklist
 
-This file contains the blocklist used by [nip.io/sslip.io](https://sslip.io), a
+This file contains the blocklist used by [nip.io/sslip.io](https://nip.io), a
 DNS service which maps hostnames with an embedded IP address to that IP address
 (e.g. `127.0.0.1.nip.io` → `127.0.0.1`). The service is sometimes abused by
 phishers, scammers and grifters, hence the need for a blocklist.
@@ -16,10 +16,10 @@ The easiest way to contribute is to email [abuse@nip.io](mailto:abuse@nip.io) wi
 
 > Please block 101.32.189.230.nip.io because it's impersonating TikTok's shop
 
-Developers may alternatively submit a [pull request](https://github.com/cunnie/sslip.io-blocklist/pulls):
+Developers may alternatively submit a [pull request](https://github.com/nip-io/blocklist/pulls):
 
 - edit `blocklist.txt`
 - add the line of the offending URL's IP address and the brand it's impersonating, e.g.
   > 101.32.189.230 # TikTok
 - keep the file sorted
-- make a good commit message. Look at [previous commits](https://github.com/cunnie/sslip.io-blocklist/commits/main/) for inspiration
+- make a good commit message. Look at [previous commits](https://github.com/nip-io/blocklist/commits/main/) for inspiration

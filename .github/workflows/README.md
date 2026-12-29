@@ -38,7 +38,7 @@ The workflow itself needs **no secrets**.
 This makes a real commit to `blocklist.txt`, so revert it afterwards:
 
 ```sh
-gh api repos/cunnie/sslip.io-blocklist/dispatches \
+gh api repos/nip-io/blocklist/dispatches \
   -f event_type=takedown \
   -f 'client_payload[ip]=192.0.2.1' \
   -f 'client_payload[target]=Test' \
