@@ -467,6 +467,7 @@
 167.235.18.77 # smtb.io
 167.235.29.143 # blog.denic.de
 167.235.65.210 # merriam-webster.com
+167.71.117.24 # Microsoft www.microsoft.com
 167.71.134.82 # thestar.com
 167.86.81.208 # TikTok Auto
 167.86.96.35 # Etsy
