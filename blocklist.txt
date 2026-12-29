@@ -55,6 +55,7 @@
 104.207.89.186 # bancodevenezuela.com
 104.207.89.219 # Microsoft
 104.207.90.153 # Banco de Venezuela BDVenlínea
+104.207.90.192 # Banco de Venezuela BDVenlínea
 104.207.90.22 # Banco de Venezuela BDVenlínea
 104.207.90.68 # Banco de Venezuela BDVenlínea
 104.207.90.89 # Banco de Venezuela BDVenlínea
@@ -363,7 +364,7 @@
 153.79.250.171 # www.bancodevenezuela.com
 153.79.250.178 # Banco de Venezuela BDVenlínea
 153.79.250.183 # Banco de Venezuela BDVenlínea
-153.79.250.183 # Banco de Venezuela BDVenlínea
+153.79.250.188 # Banco de Venezuela BDVenlínea
 153.79.250.234 # Banco de Venezuela BDVenlínea
 153.79.250.32 # Banco de Venezuela BDVenlínea
 153.79.250.85 # Banco de Venezuela BDVenlínea
@@ -838,6 +839,7 @@
 209.74.71.140 # Banco de Venezuela BDVenlínea
 209.74.81.149 # Banco de Venezuela BDVenlínea
 209.74.81.83 # www.bancodevenezuela.com
+209.74.83.71 # Banco de Venezuela BDVenlínea
 209.74.83.80 # Banco de Venezuela BDVenlínea
 209.74.85.170 # Banco de Venezuela BDVenlínea
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
