@@ -1488,6 +1488,7 @@
 89.116.181.34 # nginx HTTP/2 (CVE-2026-123007)
 89.117.120.150 # nginx HTTP/2 (CVE-2026-123007)
 89.125.209.243 # Citadel LLC citadel.com
+89.125.253.89 # Dutch HTTP vulnerability
 89.125.89.144 # Dutch HTTP vulnerability
 89.167.102.27 # some weird trading platform
 89.167.63.119 # revolut.com
