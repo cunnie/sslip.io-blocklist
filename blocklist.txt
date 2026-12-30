@@ -1473,6 +1473,7 @@
 86.106.104.24 # isleofman.com / manx.net
 86.106.104.30 # Microsoft Outlook
 86.106.104.8 # nominalia
+86.107.168.25 FlixBus flixbus.voyage
 86.38.156.169 # sxyprn.com
 86.53.110.170 # Craigslist
 87.106.236.104 # Apple / iCloud
