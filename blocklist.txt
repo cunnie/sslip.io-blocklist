@@ -354,6 +354,7 @@
 152.53.47.35 # theintercept.com
 152.70.94.211 # muckrock.com
 153.76.167.42 # Abu Dhabi National Oil Company
+153.79.228.44 # www.bancodevenezuela.com
 153.79.228.62 # Banco de Venezuela BDVenlínea
 153.79.232.101 # Banco de Venezuela BDVenlínea
 153.79.232.121 # Banco de Venezuela BDVenlínea
