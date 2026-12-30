@@ -815,6 +815,7 @@
 203.161.39.124 # Banco de Venezuela BDVenlínea
 203.161.39.132 # Banco de Venezuela BDVenlínea
 203.161.39.186 # Banco de Venezuela BDVenlínea
+203.161.47.118 # www.bancodevenezuela.com
 203.161.47.146 # Banco de Venezuela BDVenlínea
 203.161.47.234 # Banco de Venezuela BDVenlínea
 203.161.47.245 # Banco de Venezuela BDVenlínea
