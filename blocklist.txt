@@ -391,6 +391,7 @@
 158.160.32.235 # atomyze.ru
 158.178.229.68 # usatoday.com
 158.220.127.7 # Amazon.com, Inc amazon.co
+158.220.87.212 # Exness Holdings CY exness.com
 158.247.223.122 # Some Japanese site
 158.69.116.36 # Yatırım Finansman
 159.100.13.65 # Allianz Sigorta www.allianz.com.tr
