@@ -354,11 +354,15 @@
 152.70.94.211 # muckrock.com
 153.76.167.42 # Abu Dhabi National Oil Company
 153.79.228.62 # Banco de Venezuela BDVenlínea
+153.79.232.101 # Banco de Venezuela BDVenlínea
 153.79.232.121 # Banco de Venezuela BDVenlínea
 153.79.232.154 # Banco de Venezuela BDVenlínea
+153.79.232.23 # Banco de Venezuela BDVenlínea
 153.79.232.242 # Banco de Venezuela BDVenlínea
 153.79.248.103 # Banco de Venezuela BDVenlínea
+153.79.249.108 # Banco de Venezuela BDVenlínea
 153.79.249.186 # Banco de Venezuela BDVenlínea
+153.79.249.199 # Banco de Venezuela BDVenlínea
 153.79.249.204 # www.bancodevenezuela.com
 153.79.249.31 # Banco de Venezuela BDVenlínea
 153.79.250.11 # Banco de Venezuela BDVenlínea
@@ -851,6 +855,7 @@
 209.74.81.83 # www.bancodevenezuela.com
 209.74.83.71 # Banco de Venezuela BDVenlínea
 209.74.83.80 # Banco de Venezuela BDVenlínea
+209.74.85.151 # Banco de Venezuela BDVenlínea
 209.74.85.170 # Banco de Venezuela BDVenlínea
 209.74.85.197 # Banco de Venezuela bancodevenezuela.com
 209.74.85.34 # Banco de Venezuela BDVenlínea
