@@ -902,6 +902,7 @@
 213.238.167.197 # ebaumsworld.com
 213.238.167.51 # ebaumsworld.com
 213.238.167.52 # ebaumsworld.com
+213.58.234.82 # Mercado Bitcoin mercadobitcoin.com.br
 216.126.239.216 # Interac
 216.151.164.55 # URBN Urban Outfitters, Inc. freepeople.com/fpmovement/?ref=logo
 216.194.172.107 # Costco
