@@ -29,6 +29,7 @@
 103.252.116.60 # malware distribution
 103.35.191.94 # ctx.io
 103.49.131.187 # FlipKart Plus
+103.67.252.164 # BANCO UNION S.A. bancounion.com.bo
 103.75.196.193 # ymca.int
 103.75.196.210 # soft98.ir
 103.75.199.234 # freepik.com
