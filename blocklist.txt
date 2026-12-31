@@ -1505,6 +1505,7 @@
 87.58.197.171 # Общество с ограниченной ответственностью "ВК"
 87.83.234.32 # Robux
 88.119.171.196 # Dutch HTTP vulnerability
+88.198.108.89 # IAC Inc health.com
 88.198.203.52 # Kaufland
 88.2.80.109 # Abantos Vertical abantosvertical.com
 88.218.17.193 # architectureau.com
