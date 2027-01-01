@@ -1217,6 +1217,7 @@
 5.182.36.181 # Protonmail
 5.189.221.55 # amazon.com
 5.206.224.115 # ABNAMRO.nl
+5.222.141.4 # Whop whop.com
 5.230.135.174 # Revolut revolut.com
 5.250.187.205 # brave.com
 5.252.21.29 # giphy.com
