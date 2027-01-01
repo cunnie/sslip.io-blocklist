@@ -666,6 +666,7 @@
 187.126.13.178 # ALMARAI
 187.127.189.74 # ITC Hotels Limited brand
 187.41.111.49 # TikTok
+187.7.26.94 # JPMorgan Chase / Chase.com
 187.77.204.153 # TD Bank
 187.77.55.29 # Robinhood Markets, Inc.
 187.77.85.185 # Acorns
